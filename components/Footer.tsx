@@ -63,6 +63,11 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
+                <Link href="/ai-automation-india" className="text-foreground/70 hover:text-primary transition-colors">
+                  AI automation guide
+                </Link>
+              </li>
+              <li>
                 <Link href="#work" className="text-foreground/70 hover:text-primary transition-colors">
                   Our Work
                 </Link>

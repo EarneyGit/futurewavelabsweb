@@ -30,6 +30,7 @@ const Navbar = () => {
   const navItems = [
     { href: "#about-section", label: "About Us" },
     { href: "#expertise", label: "Expertise" },
+    { href: "/ai-automation-india", label: "AI Guide" },
     { href: "#reels", label: "Reels" },
     { href: "#contact", label: "Contact" }
   ];
@@ -109,7 +110,7 @@ const Navbar = () => {
               >
                 <div className="absolute inset-0 bg-gradient-to-r from-accent via-secondary to-primary opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 <div className="absolute inset-0 bg-white/20 scale-0 group-hover:scale-100 rounded-full transition-transform duration-500" />
-                <span className="relative z-10">Let's Talk</span>
+                <span className="relative z-10">Let&apos;s Talk</span>
               </Link>
             </motion.div>
           </div>
@@ -176,7 +177,7 @@ const Navbar = () => {
                     onClick={() => setIsOpen(false)}
                   >
                     <div className="absolute inset-0 bg-gradient-to-r from-accent via-secondary to-primary opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-                    <span className="relative z-10">Let's Talk</span>
+                    <span className="relative z-10">Let&apos;s Talk</span>
                   </Link>
                 </motion.div>
               </div>
